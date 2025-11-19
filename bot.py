@@ -82,7 +82,7 @@ def generate_bluesky_post(article):
     Include relevant hashtags and keep it under 300 characters.
     """
     try:
-        model = genai.GenerativeModel("models/gemini-2.5-flash-preview-05-20")
+        model = genai.GenerativeModel("models/gemini-2.5-flash")
         response = model.generate_content(prompt)
         return response.text.strip()
     except Exception as e:
